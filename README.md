@@ -35,8 +35,6 @@
 ![LVGL](https://img.shields.io/badge/LVGL-1E1E1E?style=flat-square&logo=lvgl&logoColor=white)
 
 **Tooling**  
-![avr-gcc](https://img.shields.io/badge/avr--gcc-000000?style=flat-square&logo=gnu&logoColor=white)
-![avrdude](https://img.shields.io/badge/avrdude-000000?style=flat-square&logo=gnu&logoColor=white)
 ![Make](https://img.shields.io/badge/Make-000000?style=flat-square&logo=gnu&logoColor=white)
 ![GDB](https://img.shields.io/badge/GDB-000000?style=flat-square&logo=gnu&logoColor=white)
 
